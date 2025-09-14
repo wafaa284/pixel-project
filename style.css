@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+body{
+    background-color: #f4c531;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+
+.container{
+    background-color: white;
+    border-radius: 9px;
+    width:800px ;
+    padding: 20px 10px;
+    height: 500px;
+
+
+}
+
+.container .options{
+ padding: 10px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ font-weight: bold;
+}
+
+.container .buttons{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10px;
+}
+.container .buttons button{
+    padding: 5px;
+    font-size: 16px;
+    border-radius: 5px;
+    background-color: #f4c531;
+    border:#e3af05;
+        cursor: pointer;
+  box-shadow: 0px 4px 15px rgba(227, 175, 5, 0.6);
+}
+
+
+.container .buttons input[type="color"]{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    /*من دون هاد الأسطر، input[type="color"] يجي عند كل متصفح بستيل مختلف (مثلاً في Chrome يظهر مربع صغير ملون، في Safari يبان مختلف شوية...).
+كي نكتب appearance: none;، نحذف الشكل الافتراضي باش نقدر نعمل تصميم خاص بيا: نغير الحجم، اللون، البوردر، الشادو… إلخ
+-webkit-appearance: none;
+هذا نفس الشيء بصح مخصص للمتصفحات اللي تستعمل Webkit engine (بحال Chrome, Safari).
+-moz-appearance: none;
+نفس الشيء بصح مخصص لـ Firefox (Mozilla).*/
+    cursor: pointer;
+    border: none;
+    background-color: white;
+    width: 60px;
+    height: 40px;
+}
+
+
+
+
+.griCol{ /*مربع صغير مثل pixel.*/
+    height: 1em;
+    width: 1em;
+    border: 1px solid #ddd;
+}
+
+.griRow{ /*هذا يمثل صف كامل فيه مربعات*/
+    display: flex; /*يخلي العناصر اللي بداخلو يتصفو جنب بعض*/
+}
+
+
+
